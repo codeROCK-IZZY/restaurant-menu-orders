@@ -1,0 +1,1 @@
+{"wp":"7.1.4","requests":60,"capacity":5,"modes":{"atomic":{"accepted":5,"responses":{"accepted":5,"full":55,"other":0,"samples":[]}},"naive":{"accepted":14,"responses":{"accepted":14,"full":46,"other":0,"samples":[]}}}}

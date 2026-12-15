@@ -1,0 +1,18 @@
+.rmo-menu { --rmo-line: color-mix(in srgb, currentColor 18%, transparent); }
+.rmo-status { display: inline-block; padding: .2em .7em; border-radius: 999px; font-weight: 600; font-size: .9em; }
+.rmo-status.is-open { background: #e3f4e8; color: #11592b; }
+.rmo-status.is-closed { background: #f6ebe6; color: #7a2e12; }
+.rmo-filters { display: flex; flex-wrap: wrap; gap: .5em; margin: 1em 0 1.5em; }
+.rmo-filter { font: inherit; border: 1px solid var(--rmo-line); background: transparent; color: inherit; border-radius: 999px; padding: .3em .9em; cursor: pointer; }
+.rmo-filter[aria-pressed="true"] { color: inherit; outline: 2px solid currentColor; background: color-mix(in srgb, currentColor 12%, transparent); }
+.rmo-filter:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.rmo-section { margin-bottom: 2em; }
+.rmo-items { list-style: none; margin: 0; padding: 0; }
+.rmo-item { padding: .8em 0; border-bottom: 1px solid var(--rmo-line); }
+.rmo-item-head { display: flex; justify-content: space-between; gap: 1em; align-items: baseline; }
+.rmo-name { font-weight: 600; }
+.rmo-item-head::after { content: ""; order: 1; flex: 1; border-bottom: 1px dotted var(--rmo-line); margin: 0 .5em; transform: translateY(-.3em); }
+.rmo-price { order: 2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rmo-desc, .rmo-tags { margin: .25em 0 0; opacity: .8; font-size: .95em; }
+.rmo-allergens { display: block; font-style: italic; }
+.rmo-item.is-sold-out .rmo-name { text-decoration: line-through; opacity: .6; }

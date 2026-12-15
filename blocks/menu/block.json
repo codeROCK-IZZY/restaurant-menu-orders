@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "restaurant-menu/menu",
+	"title": "Restaurant menu",
+	"category": "widgets",
+	"icon": "food",
+	"description": "The menu by section, with prices, dietary filters and an open-now status.",
+	"textdomain": "restaurant-menu-orders",
+	"attributes": {
+		"showStatus": { "type": "boolean", "default": true },
+		"showFilters": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": ["wide", "full"], "interactivity": true },
+	"editorScript": "file:./index.js",
+	"viewScriptModule": "file:./view.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
